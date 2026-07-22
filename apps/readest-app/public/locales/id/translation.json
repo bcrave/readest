@@ -1689,5 +1689,12 @@
   "All tools are in the toolbar.": "Semua alat ada di bilah alat.",
   "Add all": "Tambah semua",
   "Clear all": "Hapus semua",
-  "No tools, drag one here": "Tidak ada alat, seret satu ke sini"
+  "No tools, drag one here": "Tidak ada alat, seret satu ke sini",
+  "Learning Mode": "Mode Belajar",
+  "Learning Mode is currently available to a limited beta group.": "Mode Belajar saat ini tersedia untuk grup beta terbatas.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Mode Belajar memerlukan EPUB dengan setidaknya satu bab yang dapat digunakan dalam daftar isinya.",
+  "This EPUB does not identify German as its primary language.": "EPUB ini tidak menetapkan bahasa Jerman sebagai bahasa utamanya.",
+  "Continue": "Lanjutkan",
+  "Learning Language": "Bahasa Pembelajaran",
+  "German": "Bahasa Jerman"
 }

@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "Alle gereedschappen staan op de werkbalk.",
   "Add all": "Alles toevoegen",
   "Clear all": "Alles wissen",
-  "No tools, drag one here": "Geen gereedschappen, sleep er een hierheen"
+  "No tools, drag one here": "Geen gereedschappen, sleep er een hierheen",
+  "Learning Mode": "Leermodus",
+  "Learning Mode is currently available to a limited beta group.": "De leermodus is momenteel beschikbaar voor een beperkte bètagroep.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Voor de leermodus is een EPUB nodig met ten minste één bruikbaar hoofdstuk in de inhoudsopgave.",
+  "This EPUB does not identify German as its primary language.": "Dit EPUB-bestand vermeldt Duits niet als primaire taal.",
+  "Continue": "Doorgaan",
+  "Learning Language": "Leertaal",
+  "German": "Duits"
 }

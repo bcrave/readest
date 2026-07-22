@@ -1788,5 +1788,12 @@
   "All tools are in the toolbar.": "Vsa orodja so v orodni vrstici.",
   "Add all": "Dodaj vse",
   "Clear all": "Počisti vse",
-  "No tools, drag one here": "Ni orodij, povlecite eno sem"
+  "No tools, drag one here": "Ni orodij, povlecite eno sem",
+  "Learning Mode": "Način učenja",
+  "Learning Mode is currently available to a limited beta group.": "Način učenja je trenutno na voljo omejeni skupini beta uporabnikov.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Način učenja zahteva EPUB z vsaj enim uporabnim poglavjem v kazalu vsebine.",
+  "This EPUB does not identify German as its primary language.": "Ta EPUB ne navaja nemščine kot primarnega jezika.",
+  "Continue": "Nadaljuj",
+  "Learning Language": "Jezik učenja",
+  "German": "Nemščina"
 }

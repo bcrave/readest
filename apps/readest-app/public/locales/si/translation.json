@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "සියලුම මෙවලම් මෙවලම් තීරුවේ ඇත.",
   "Add all": "සියල්ල එක් කරන්න",
   "Clear all": "සියල්ල හිස් කරන්න",
-  "No tools, drag one here": "මෙවලම් නැත, මෙතැනට එකක් ඇද දමන්න"
+  "No tools, drag one here": "මෙවලම් නැත, මෙතැනට එකක් ඇද දමන්න",
+  "Learning Mode": "ඉගෙනුම් ප්‍රකාරය",
+  "Learning Mode is currently available to a limited beta group.": "ඉගෙනුම් ප්‍රකාරය දැනට සීමිත බීටා කණ්ඩායමකට ලබා ගත හැකිය.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "ඉගෙනුම් ප්‍රකාරයට පටුනෙහි අවම වශයෙන් භාවිත කළ හැකි එක් පරිච්ඡේදයක් සහිත EPUB එකක් අවශ්‍ය වේ.",
+  "This EPUB does not identify German as its primary language.": "මෙම EPUB එක ජර්මානු භාෂාව ප්‍රධාන භාෂාව ලෙස හඳුනා නොගනී.",
+  "Continue": "ඉදිරියට",
+  "Learning Language": "ඉගෙනුම් භාෂාව",
+  "German": "ජර්මානු"
 }

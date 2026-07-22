@@ -1689,5 +1689,12 @@
   "All tools are in the toolbar.": "所有工具都在工具栏中。",
   "Add all": "全部添加",
   "Clear all": "全部清除",
-  "No tools, drag one here": "没有工具，拖一个到这里"
+  "No tools, drag one here": "没有工具，拖一个到这里",
+  "Learning Mode": "学习模式",
+  "Learning Mode is currently available to a limited beta group.": "学习模式目前仅向有限的测试群体开放。",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "学习模式需要 EPUB 的目录中至少包含一个可用章节。",
+  "This EPUB does not identify German as its primary language.": "此 EPUB 未将德语标识为主要语言。",
+  "Continue": "继续",
+  "Learning Language": "学习语言",
+  "German": "德语"
 }

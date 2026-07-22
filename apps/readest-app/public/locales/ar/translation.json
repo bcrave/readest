@@ -1854,5 +1854,12 @@
   "All tools are in the toolbar.": "جميع الأدوات موجودة في شريط الأدوات.",
   "Add all": "إضافة الكل",
   "Clear all": "مسح الكل",
-  "No tools, drag one here": "لا توجد أدوات، اسحب واحدة إلى هنا"
+  "No tools, drag one here": "لا توجد أدوات، اسحب واحدة إلى هنا",
+  "Learning Mode": "وضع التعلّم",
+  "Learning Mode is currently available to a limited beta group.": "وضع التعلّم متاح حاليًا لمجموعة تجريبية محدودة.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "يتطلب وضع التعلّم ملف EPUB يحتوي جدول محتوياته على فصل واحد صالح للاستخدام على الأقل.",
+  "This EPUB does not identify German as its primary language.": "لا يحدد ملف EPUB هذا اللغة الألمانية كلغة أساسية.",
+  "Continue": "متابعة",
+  "Learning Language": "لغة التعلّم",
+  "German": "الألمانية"
 }

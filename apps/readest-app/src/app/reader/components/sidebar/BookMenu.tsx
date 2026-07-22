@@ -98,6 +98,10 @@ const BookMenu: React.FC<BookMenuProps> = ({ menuClassName, setIsDropdownOpen })
     setProofreadRulesVisibility(true);
     setIsDropdownOpen?.(false);
   };
+  const openLearningMode = () => {
+    eventDispatcher.dispatch('open-learning-mode', { bookKey: sideBarBookKey });
+    setIsDropdownOpen?.(false);
+  };
   const handlePullKOSync = () => {
     eventDispatcher.dispatch('pull-kosync', { bookKey: sideBarBookKey });
     setIsDropdownOpen?.(false);
@@ -196,6 +200,7 @@ const BookMenu: React.FC<BookMenuProps> = ({ menuClassName, setIsDropdownOpen })
         </MenuItem>
       )}
       <hr aria-hidden='true' className='border-base-200 my-1' />
+      {isWebAppPlatform() && <MenuItem label={_('Learning Mode')} onClick={openLearningMode} />}
       <MenuItem label={_('Proofread')} onClick={showProofreadRulesWindow} />
       <hr aria-hidden='true' className='border-base-200 my-1' />
       <MenuItem label={_('Export Annotations')} onClick={handleExportAnnotations} />

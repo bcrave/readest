@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "அனைத்து கருவிகளும் கருவிப்பட்டியில் உள்ளன.",
   "Add all": "அனைத்தையும் சேர்",
   "Clear all": "அனைத்தையும் அழி",
-  "No tools, drag one here": "கருவிகள் இல்லை, ஒன்றை இங்கே இழுக்கவும்"
+  "No tools, drag one here": "கருவிகள் இல்லை, ஒன்றை இங்கே இழுக்கவும்",
+  "Learning Mode": "கற்றல் பயன்முறை",
+  "Learning Mode is currently available to a limited beta group.": "கற்றல் பயன்முறை தற்போது வரையறுக்கப்பட்ட பீட்டா குழுவிற்கு கிடைக்கிறது.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "கற்றல் பயன்முறைக்கு உள்ளடக்க அட்டவணையில் குறைந்தது ஒரு பயன்படுத்தக்கூடிய அத்தியாயம் உள்ள EPUB தேவை.",
+  "This EPUB does not identify German as its primary language.": "இந்த EPUB ஜெர்மன் மொழியை முதன்மை மொழியாகக் குறிப்பிடவில்லை.",
+  "Continue": "தொடரவும்",
+  "Learning Language": "கற்றல் மொழி",
+  "German": "ஜெர்மன்"
 }

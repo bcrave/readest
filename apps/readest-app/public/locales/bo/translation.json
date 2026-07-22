@@ -1689,5 +1689,12 @@
   "All tools are in the toolbar.": "ལག་ཆ་ཡོངས་རྫོགས་ལག་ཆའི་ཕྲེང་ནང་ཡོད།",
   "Add all": "ཚང་མ་སྣོན་པ།",
   "Clear all": "ཚང་མ་གཙང་སེལ།",
-  "No tools, drag one here": "ལག་ཆ་མེད། འདིར་གཅིག་འདྲུད་རོགས།"
+  "No tools, drag one here": "ལག་ཆ་མེད། འདིར་གཅིག་འདྲུད་རོགས།",
+  "Learning Mode": "སློབ་སྦྱོང་རྣམ་པ།",
+  "Learning Mode is currently available to a limited beta group.": "ད་ལྟ་སློབ་སྦྱོང་རྣམ་པ་ཚོད་ལྟའི་ཚོགས་ཆུང་ཞིག་ལ་མ་གཏོགས་སྤྱོད་མི་ཐུབ།",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "སློབ་སྦྱོང་རྣམ་པ་ལ་དཀར་ཆག་ནང་སྤྱོད་རུང་གི་ལེའུ་གཅིག་ཡོད་པའི EPUB དགོས།",
+  "This EPUB does not identify German as its primary language.": "EPUB འདིས་འཇར་མན་སྐད་སྐད་ཡིག་གཙོ་བོར་ངོས་འཛིན་མ་བྱས།",
+  "Continue": "མུ་མཐུད།",
+  "Learning Language": "སློབ་སྦྱོང་སྐད་ཡིག",
+  "German": "འཇར་མན་སྐད།"
 }

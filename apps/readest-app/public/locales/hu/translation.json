@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "Minden eszköz az eszköztáron van.",
   "Add all": "Összes hozzáadása",
   "Clear all": "Összes törlése",
-  "No tools, drag one here": "Nincsenek eszközök, húzz ide egyet"
+  "No tools, drag one here": "Nincsenek eszközök, húzz ide egyet",
+  "Learning Mode": "Tanulási mód",
+  "Learning Mode is currently available to a limited beta group.": "A Tanulási mód jelenleg egy korlátozott béta csoport számára érhető el.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "A Tanulási módhoz olyan EPUB szükséges, amelynek tartalomjegyzékében legalább egy használható fejezet található.",
+  "This EPUB does not identify German as its primary language.": "Ez az EPUB nem a németet jelöli meg elsődleges nyelvként.",
+  "Continue": "Folytatás",
+  "Learning Language": "Tanulási nyelv",
+  "German": "Német"
 }

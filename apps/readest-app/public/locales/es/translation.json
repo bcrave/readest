@@ -1755,5 +1755,12 @@
   "All tools are in the toolbar.": "Todas las herramientas están en la barra de herramientas.",
   "Add all": "Añadir todo",
   "Clear all": "Borrar todo",
-  "No tools, drag one here": "No hay herramientas, arrastra una aquí"
+  "No tools, drag one here": "No hay herramientas, arrastra una aquí",
+  "Learning Mode": "Modo de aprendizaje",
+  "Learning Mode is currently available to a limited beta group.": "El modo de aprendizaje está disponible actualmente para un grupo beta limitado.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "El modo de aprendizaje requiere un EPUB con al menos un capítulo utilizable en su tabla de contenido.",
+  "This EPUB does not identify German as its primary language.": "Este EPUB no identifica el alemán como idioma principal.",
+  "Continue": "Continuar",
+  "Learning Language": "Idioma de aprendizaje",
+  "German": "Alemán"
 }

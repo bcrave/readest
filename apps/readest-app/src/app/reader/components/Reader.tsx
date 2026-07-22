@@ -30,6 +30,7 @@ import { Toast } from '@/components/Toast';
 import { getLocale } from '@/utils/misc';
 import { initDayjs } from '@/utils/time';
 import ReaderContent from './ReaderContent';
+import { LearningModeManager } from './learning/LearningMode';
 
 /*
 Z-Index Layering Guide:
@@ -181,6 +182,7 @@ const Reader: React.FC<{ ids?: string }> = ({ ids }) => {
         <KeyboardShortcutsHelp />
         <UpdaterWindow />
         <ProofreadRulesManager />
+        <LearningModeManager />
         <Toast />
       </Suspense>
     </div>

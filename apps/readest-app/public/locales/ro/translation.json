@@ -1755,5 +1755,12 @@
   "All tools are in the toolbar.": "Toate instrumentele sunt în bara de instrumente.",
   "Add all": "Adaugă tot",
   "Clear all": "Șterge tot",
-  "No tools, drag one here": "Niciun instrument, trage unul aici"
+  "No tools, drag one here": "Niciun instrument, trage unul aici",
+  "Learning Mode": "Mod de învățare",
+  "Learning Mode is currently available to a limited beta group.": "Modul de învățare este disponibil momentan unui grup beta restrâns.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Modul de învățare necesită un EPUB cu cel puțin un capitol utilizabil în cuprins.",
+  "This EPUB does not identify German as its primary language.": "Acest EPUB nu identifică germana ca limbă principală.",
+  "Continue": "Continuă",
+  "Learning Language": "Limba de învățare",
+  "German": "Germană"
 }

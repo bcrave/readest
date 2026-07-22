@@ -1689,5 +1689,12 @@
   "All tools are in the toolbar.": "เครื่องมือทั้งหมดอยู่ในแถบเครื่องมือแล้ว",
   "Add all": "เพิ่มทั้งหมด",
   "Clear all": "ล้างทั้งหมด",
-  "No tools, drag one here": "ไม่มีเครื่องมือ ลากมาที่นี่สักรายการ"
+  "No tools, drag one here": "ไม่มีเครื่องมือ ลากมาที่นี่สักรายการ",
+  "Learning Mode": "โหมดการเรียนรู้",
+  "Learning Mode is currently available to a limited beta group.": "ขณะนี้โหมดการเรียนรู้เปิดให้ใช้เฉพาะกลุ่มเบต้าแบบจำกัด",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "โหมดการเรียนรู้ต้องใช้ EPUB ที่มีอย่างน้อยหนึ่งบทที่ใช้งานได้ในสารบัญ",
+  "This EPUB does not identify German as its primary language.": "EPUB นี้ไม่ได้ระบุภาษาเยอรมันเป็นภาษาหลัก",
+  "Continue": "ดำเนินการต่อ",
+  "Learning Language": "ภาษาที่เรียน",
+  "German": "ภาษาเยอรมัน"
 }

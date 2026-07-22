@@ -1689,5 +1689,12 @@
   "All tools are in the toolbar.": "Tất cả công cụ đều ở trên thanh công cụ.",
   "Add all": "Thêm tất cả",
   "Clear all": "Xóa tất cả",
-  "No tools, drag one here": "Không có công cụ, hãy kéo một công cụ vào đây"
+  "No tools, drag one here": "Không có công cụ, hãy kéo một công cụ vào đây",
+  "Learning Mode": "Chế độ học",
+  "Learning Mode is currently available to a limited beta group.": "Chế độ học hiện chỉ dành cho một nhóm thử nghiệm giới hạn.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Chế độ học yêu cầu EPUB có ít nhất một chương sử dụng được trong mục lục.",
+  "This EPUB does not identify German as its primary language.": "EPUB này không xác định tiếng Đức là ngôn ngữ chính.",
+  "Continue": "Tiếp tục",
+  "Learning Language": "Ngôn ngữ học",
+  "German": "Tiếng Đức"
 }

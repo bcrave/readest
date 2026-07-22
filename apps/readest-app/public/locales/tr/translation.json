@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "Tüm araçlar araç çubuğunda.",
   "Add all": "Tümünü ekle",
   "Clear all": "Tümünü temizle",
-  "No tools, drag one here": "Araç yok, buraya bir tane sürükleyin"
+  "No tools, drag one here": "Araç yok, buraya bir tane sürükleyin",
+  "Learning Mode": "Öğrenme Modu",
+  "Learning Mode is currently available to a limited beta group.": "Öğrenme Modu şu anda sınırlı bir beta grubunun kullanımına açıktır.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Öğrenme Modu, içindekiler tablosunda en az bir kullanılabilir bölüm bulunan bir EPUB gerektirir.",
+  "This EPUB does not identify German as its primary language.": "Bu EPUB, Almancayı birincil dil olarak belirtmiyor.",
+  "Continue": "Devam et",
+  "Learning Language": "Öğrenme Dili",
+  "German": "Almanca"
 }

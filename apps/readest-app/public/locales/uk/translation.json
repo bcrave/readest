@@ -1788,5 +1788,12 @@
   "All tools are in the toolbar.": "Усі інструменти на панелі інструментів.",
   "Add all": "Додати все",
   "Clear all": "Очистити все",
-  "No tools, drag one here": "Немає інструментів, перетягніть один сюди"
+  "No tools, drag one here": "Немає інструментів, перетягніть один сюди",
+  "Learning Mode": "Режим навчання",
+  "Learning Mode is currently available to a limited beta group.": "Режим навчання наразі доступний лише обмеженій бета-групі.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Для режиму навчання потрібен EPUB, у змісті якого є принаймні один придатний розділ.",
+  "This EPUB does not identify German as its primary language.": "У цьому EPUB німецьку не вказано як основну мову.",
+  "Continue": "Продовжити",
+  "Learning Language": "Мова навчання",
+  "German": "Німецька"
 }

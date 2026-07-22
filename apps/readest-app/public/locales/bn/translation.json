@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "সব টুল টুলবারে রয়েছে।",
   "Add all": "সব যোগ করুন",
   "Clear all": "সব মুছুন",
-  "No tools, drag one here": "কোনো টুল নেই, এখানে একটি টেনে আনুন"
+  "No tools, drag one here": "কোনো টুল নেই, এখানে একটি টেনে আনুন",
+  "Learning Mode": "শেখার মোড",
+  "Learning Mode is currently available to a limited beta group.": "শেখার মোড বর্তমানে সীমিত বিটা গ্রুপের জন্য উপলভ্য।",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "শেখার মোডের জন্য এমন একটি EPUB প্রয়োজন যার সূচিপত্রে অন্তত একটি ব্যবহারযোগ্য অধ্যায় রয়েছে।",
+  "This EPUB does not identify German as its primary language.": "এই EPUB-এ জার্মানকে প্রধান ভাষা হিসেবে চিহ্নিত করা হয়নি।",
+  "Continue": "চালিয়ে যান",
+  "Learning Language": "শেখার ভাষা",
+  "German": "জার্মান"
 }

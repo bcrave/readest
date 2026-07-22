@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "همهٔ ابزارها در نوار ابزار هستند.",
   "Add all": "افزودن همه",
   "Clear all": "پاک کردن همه",
-  "No tools, drag one here": "هیچ ابزاری نیست، یکی را به اینجا بکشید"
+  "No tools, drag one here": "هیچ ابزاری نیست، یکی را به اینجا بکشید",
+  "Learning Mode": "حالت یادگیری",
+  "Learning Mode is currently available to a limited beta group.": "حالت یادگیری در حال حاضر فقط برای گروه محدودی از کاربران آزمایشی در دسترس است.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "حالت یادگیری به یک EPUB با حداقل یک فصل قابل استفاده در فهرست مطالب نیاز دارد.",
+  "This EPUB does not identify German as its primary language.": "این EPUB زبان آلمانی را به‌عنوان زبان اصلی مشخص نکرده است.",
+  "Continue": "ادامه",
+  "Learning Language": "زبان یادگیری",
+  "German": "آلمانی"
 }

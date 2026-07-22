@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "सभी टूल टूलबार में हैं।",
   "Add all": "सभी जोड़ें",
   "Clear all": "सभी साफ़ करें",
-  "No tools, drag one here": "कोई टूल नहीं, यहाँ एक खींचें"
+  "No tools, drag one here": "कोई टूल नहीं, यहाँ एक खींचें",
+  "Learning Mode": "सीखने का मोड",
+  "Learning Mode is currently available to a limited beta group.": "सीखने का मोड फ़िलहाल सीमित बीटा समूह के लिए उपलब्ध है।",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "सीखने के मोड के लिए ऐसा EPUB चाहिए जिसकी विषय-सूची में कम से कम एक उपयोग योग्य अध्याय हो।",
+  "This EPUB does not identify German as its primary language.": "यह EPUB जर्मन को अपनी प्राथमिक भाषा के रूप में नहीं बताता है।",
+  "Continue": "जारी रखें",
+  "Learning Language": "सीखने की भाषा",
+  "German": "जर्मन"
 }

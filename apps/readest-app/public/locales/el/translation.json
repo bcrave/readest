@@ -1722,5 +1722,12 @@
   "All tools are in the toolbar.": "Όλα τα εργαλεία βρίσκονται στη γραμμή εργαλείων.",
   "Add all": "Προσθήκη όλων",
   "Clear all": "Εκκαθάριση όλων",
-  "No tools, drag one here": "Δεν υπάρχουν εργαλεία, σύρετε ένα εδώ"
+  "No tools, drag one here": "Δεν υπάρχουν εργαλεία, σύρετε ένα εδώ",
+  "Learning Mode": "Λειτουργία εκμάθησης",
+  "Learning Mode is currently available to a limited beta group.": "Η λειτουργία εκμάθησης είναι προς το παρόν διαθέσιμη σε μια περιορισμένη ομάδα beta.",
+  "Learning Mode requires an EPUB with at least one usable chapter in its table of contents.": "Η λειτουργία εκμάθησης απαιτεί ένα EPUB με τουλάχιστον ένα χρησιμοποιήσιμο κεφάλαιο στον πίνακα περιεχομένων του.",
+  "This EPUB does not identify German as its primary language.": "Αυτό το EPUB δεν προσδιορίζει τα Γερμανικά ως κύρια γλώσσα.",
+  "Continue": "Συνέχεια",
+  "Learning Language": "Γλώσσα εκμάθησης",
+  "German": "Γερμανικά"
 }
