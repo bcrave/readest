@@ -1,0 +1,3 @@
+# Use Azure Batch Synthesis for Learning Passage audio
+
+Learning Mode needs durable audio plus sentence and word timing data for passages up to 30 minutes long. Use Azure Speech Batch Synthesis because one asynchronous job can produce long-form audio together with word and sentence boundary outputs, which directly supports passage playback and sentence-based Quiz Prompts; retain one continuous 24 kHz/48 kbps mono MP3 artifact per passage to preserve prosody and use timing metadata to play sentence slices. This intentionally bypasses Readest's existing Web Speech, native TTS, and unofficial Edge consumer TTS paths for Learning Mode.

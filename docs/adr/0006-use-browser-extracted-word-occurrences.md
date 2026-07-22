@@ -1,0 +1,3 @@
+# Use browser-extracted Word Occurrences as canonical
+
+Learning Mode must map every obscured or revealed Word Occurrence back to an exact EPUB DOM range. Reuse and extend Readest's browser-side text walking, language-aware segmentation, and TTS-readable content filter to extract locator-backed occurrences, including visible headings while excluding hidden notes and navigation. Send those occurrences to the server for normalization into Vocabulary Items, validation against Azure timing output, and persistence. Do not independently re-tokenize passage text on the server or apply replacement-style TTS proofread rules; fail passage preparation visibly when provider timing data cannot be reconciled with the submitted occurrences.

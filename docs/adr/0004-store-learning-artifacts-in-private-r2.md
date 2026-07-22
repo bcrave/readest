@@ -1,0 +1,3 @@
+# Store Learning Passage artifacts in private R2
+
+Azure batch outputs are temporary, while Learning Passages must persist across visits. Copy generated audio and raw timing artifacts into a dedicated private Cloudflare R2 bucket, and keep ownership, processing status, timing metadata, and object keys in authoritative Postgres records rather than storing large binary objects in the database. Namespace artifacts per learner and passage; do not deduplicate user-provided book audio across learners in the MVP. Permanently deleting a Learning Book cascades to its Learning Mode state and private artifacts rather than retaining cross-book earned vocabulary.
